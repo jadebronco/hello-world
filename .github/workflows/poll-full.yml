@@ -1,0 +1,48 @@
+name: poll-full
+
+# Full-watchlist co-primary poller (lever M1, built 2026-12-03).
+# Same machinery as poll-hot.yml but polls all ~1,226 boards in
+# watchlist.json. Runs every 6 hours: the full list is too heavy for
+# the 15-minute cadence inside GitHub Actions free-tier minutes on a
+# private repo (see README.md — minutes math).
+on:
+  schedule:
+    - cron: "23 1,7,13,19 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: poller
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install deps
+        run: pip install --quiet requests
+      - name: Poll full watchlist
+        run: python3 poll_offvm.py
+      - name: Commit results back
+        run: |
+          git config user.name "brain-poller"
+          git config user.email "brain-poller@users.noreply.github.com"
+          git add seen.json finds.jsonl results/last_run.json \
+                  etag_store.json host_cooldowns.json detect_errors.json \
+                  dropped_boards.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "no changes to commit"
+            exit 0
+          fi
+          git commit -m "poll(full): $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && break
+            sleep 5
+          done
