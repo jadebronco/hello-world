@@ -1,0 +1,248 @@
+{
+ "adobe": {
+  "host": "adobe.wd5.myworkdayjobs.com",
+  "site": "external_experienced"
+ },
+ "alkami": {
+  "host": "alkami.wd12.myworkdayjobs.com",
+  "note": "Tenant resolved 2026-12-01 by CXS probe during watchlist-completeness audit: site answered live with total=38 postings. Board was previously touched in briefs/hunts with no watchlist coverage.",
+  "site": "Alkami"
+ },
+ "allstate": {
+  "host": "allstate.wd5.myworkdayjobs.com",
+  "note": "Tenant resolved 2026-12-01 by CXS probe during watchlist-completeness audit: site answered live with total=347 postings. Board was previously touched in briefs/hunts with no watchlist coverage.",
+  "site": "Allstate_Careers"
+ },
+ "ambgroup": {
+  "host": "ambgroup.wd1.myworkdayjobs.com",
+  "note": "Tenant resolved 2026-12-01 by CXS probe during watchlist-completeness audit: site answered live with total=30 postings. Board was previously touched in briefs/hunts with no watchlist coverage.",
+  "site": "AMB_West"
+ },
+ "ameriprise": {
+  "host": "ameriprise.wd5.myworkdayjobs.com",
+  "note": "Tenant resolved 2026-12-01 by CXS probe during watchlist-completeness audit: site answered live with total=189 postings. Board was previously touched in briefs/hunts with no watchlist coverage.",
+  "site": "Ameriprise"
+ },
+ "amlrightsource": {
+  "host": "amlrightsource.wd1.myworkdayjobs.com",
+  "note": "Site discovered Oct 31, 2026 by CXS probe during the 10:40 realtime run: 63 Financial Crimes Investigator postings enumerated; Utah entry-level R-103201 ($40,000->$42,000, pay-floor kill), Utah senior R-103255 = already filed #37.",
+  "site": "AMLRightSource"
+ },
+ "bmo": {
+  "host": "bmo.wd3.myworkdayjobs.com",
+  "site": "External"
+ },
+ "breadfinancial": {
+  "host": "alliancedata.wd5.myworkdayjobs.com",
+  "site": "bread"
+ },
+ "capitalone": {
+  "host": "capitalone.wd12.myworkdayjobs.com",
+  "site": "Capital_One"
+ },
+ "centene": {
+  "host": "centene.wd5.myworkdayjobs.com",
+  "note": "Pinned Nov 23, 2026 (Lane 3 recovery sweep): from Nov 22, 2026 filing URLs (e.g. /en-US/Centene_External/job/Remote-MO/Manager--Training_1672694).",
+  "site": "Centene_External"
+ },
+ "draftkings": {
+  "host": "draftkings.wd1.myworkdayjobs.com",
+  "site": "DraftKings"
+ },
+ "equifax": {
+  "host": "equifax.wd5.myworkdayjobs.com",
+  "site": "External"
+ },
+ "fifththird": {
+  "host": "fifththird.wd5.myworkdayjobs.com",
+  "site": "53Careers"
+ },
+ "fullsteam": {
+  "host": "fullsteam.wd1.myworkdayjobs.com",
+  "note": "Tenant resolved 2026-12-01 by CXS probe during watchlist-completeness audit: site answered live with total=14 postings. Board was previously touched in briefs/hunts with no watchlist coverage.",
+  "site": "External"
+ },
+ "gdit": {
+  "host": "gdit.wd5.myworkdayjobs.com",
+  "site": "External_Career_Site"
+ },
+ "ghc": {
+  "host": "ghc.wd1.myworkdayjobs.com",
+  "note": "Tenant resolved 2026-12-01 by CXS probe during watchlist-completeness audit: site answered live with total=40 postings. Board was previously touched in briefs/hunts with no watchlist coverage.",
+  "site": "Kaplan_Careers"
+ },
+ "godirect": {
+  "host": "godirect.wd5.myworkdayjobs.com",
+  "note": "Tenant resolved 2026-12-01 by CXS probe during watchlist-completeness audit: site answered live with total=117 postings. Board was previously touched in briefs/hunts with no watchlist coverage.",
+  "site": "voya_jobs"
+ },
+ "greendot": {
+  "host": "greendotcorp.wd1.myworkdayjobs.com",
+  "note": "Added Oct 27, 2026 from miner F CXS sweep: 29 postings enumerated, zero compliance roles live that day (Built In compliance cluster was stale).",
+  "site": "External"
+ },
+ "guidehouse": {
+  "host": "guidehouse.wd1.myworkdayjobs.com",
+  "note": "Tenant resolved 2026-12-01 by CXS probe during watchlist-completeness audit: site answered live with total=866 postings. Board was previously touched in briefs/hunts with no watchlist coverage.",
+  "site": "External"
+ },
+ "huntington": {
+  "host": "huntington.wd12.myworkdayjobs.com",
+  "site": "HNBCareers"
+ },
+ "imh": {
+  "host": "imh.wd108.myworkdayjobs.com",
+  "note": "Intermountain Health \u2014 cracked Nov 23, 2026 by health sweep",
+  "site": "IntermountainCareers",
+  "tenant": "imh"
+ },
+ "incora": {
+  "host": "incora.wd5.myworkdayjobs.com",
+  "note": "Tenant resolved 2026-12-01 by CXS probe during watchlist-completeness audit: site answered live with total=118 postings. Board was previously touched in briefs/hunts with no watchlist coverage.",
+  "site": "Incora"
+ },
+ "keybank": {
+  "host": "keybank.wd5.myworkdayjobs.com",
+  "site": "External_Career_Site"
+ },
+ "landolakes": {
+  "host": "landolakes.wd1.myworkdayjobs.com",
+  "note": "Tenant resolved 2026-12-01 by CXS probe during watchlist-completeness audit: site answered live with total=143 postings. Board was previously touched in briefs/hunts with no watchlist coverage.",
+  "site": "LandOLakes"
+ },
+ "lendingclub": {
+  "host": "lendingclub.wd1.myworkdayjobs.com",
+  "site": "External"
+ },
+ "macu": {
+  "host": "macu.wd5.myworkdayjobs.com",
+  "site": "MACU_Careers"
+ },
+ "mtb": {
+  "host": "mtb.wd5.myworkdayjobs.com",
+  "site": "MTB"
+ },
+ "ntrs": {
+  "host": "ntrs.wd1.myworkdayjobs.com",
+  "site": "NorthernTrust"
+ },
+ "nvidia": {
+  "host": "nvidia.wd5.myworkdayjobs.com",
+  "site": "NVIDIAExternalCareerSite"
+ },
+ "pcg": {
+  "host": "pcg.wd1.myworkdayjobs.com",
+  "note": "Tenant resolved 2026-12-01 by CXS probe during watchlist-completeness audit: site answered live with total=72 postings. Board was previously touched in briefs/hunts with no watchlist coverage.",
+  "site": "PCG_External_Careers"
+ },
+ "pg": {
+  "host": "pg.wd5.myworkdayjobs.com",
+  "note": "Pinned Dec 1, 2026 by Northern Utah census: P&G careers front is Phenom (pgcareers.com) over this Workday tenant; CXS probe verified live Dec 1, 2026 \u2014 searchText 'Box Elder' total 7, BOX ELDER PLANT postings R000154699 / R000163390 / R000160331 returned. Site ID '1000' confirmed (other site guesses 404).",
+  "site": "1000"
+ },
+ "pnc": {
+  "host": "pnc.wd5.myworkdayjobs.com",
+  "site": "External"
+ },
+ "premera": {
+  "host": "premera.wd5.myworkdayjobs.com",
+  "note": "Tenant resolved 2026-12-01 by CXS probe during watchlist-completeness audit: site answered live with total=20 postings. Board was previously touched in briefs/hunts with no watchlist coverage.",
+  "site": "Premera"
+ },
+ "principal": {
+  "host": "principal.wd1.myworkdayjobs.com",
+  "note": "Pinned Nov 23, 2026 (Lane 3 recovery sweep): from Nov 19, 2026 JR26090317 brief; tenant CXS HTTP 422/down since Nov 19, 2026.",
+  "site": "PrincipalCareers"
+ },
+ "provo": {
+  "host": "provo.wd1.myworkdayjobs.com",
+  "site": "ProvoCityExternalCareerSite"
+ },
+ "r1rcm": {
+  "host": "r1rcm.wd1.myworkdayjobs.com",
+  "note": "Added Nov 26, 2026 by parent after detection-lag audit found the tenant missing (filings #700 and #1209 were worked without standing detect coverage).",
+  "site": "R1RCM"
+ },
+ "regions": {
+  "host": "regions.wd5.myworkdayjobs.com",
+  "site": "Regions_Careers"
+ },
+ "rideuta": {
+  "host": "rideuta.wd12.myworkdayjobs.com",
+  "note": "Tenant resolved 2026-12-01 by CXS probe during watchlist-completeness audit: site answered live with total=11 postings. Board was previously touched in briefs/hunts with no watchlist coverage.",
+  "site": "UTA"
+ },
+ "salesforce": {
+  "host": "salesforce.wd12.myworkdayjobs.com",
+  "site": "External_Career_Site"
+ },
+ "slc": {
+  "host": "slcgov.wd115.myworkdayjobs.com",
+  "site": "SLC"
+ },
+ "synchronyfinancial": {
+  "host": "synchronyfinancial.wd5.myworkdayjobs.com",
+  "site": "Careers"
+ },
+ "td": {
+  "host": "td.wd3.myworkdayjobs.com",
+  "site": "TD_Bank_Careers"
+ },
+ "theocc": {
+  "host": "theocc.wd5.myworkdayjobs.com",
+  "note": "Tenant resolved 2026-12-01 by CXS probe during watchlist-completeness audit: site answered live with total=62 postings. Board was previously touched in briefs/hunts with no watchlist coverage.",
+  "site": "careers"
+ },
+ "thomsonreuters": {
+  "host": "thomsonreuters.wd5.myworkdayjobs.com",
+  "site": "External_Career_Site"
+ },
+ "transamerica": {
+  "host": "transamerica.wd5.myworkdayjobs.com",
+  "note": "Tenant resolved 2026-12-01 by CXS probe during watchlist-completeness audit: site answered live with total=177 postings. Board was previously touched in briefs/hunts with no watchlist coverage.",
+  "site": "US"
+ },
+ "travelers": {
+  "host": "travelers.wd5.myworkdayjobs.com",
+  "site": "External"
+ },
+ "troweprice": {
+  "host": "troweprice.wd5.myworkdayjobs.com",
+  "note": "Tenant resolved 2026-12-01 by CXS probe during watchlist-completeness audit: site answered live with total=139 postings. Board was previously touched in briefs/hunts with no watchlist coverage.",
+  "site": "TRowePrice"
+ },
+ "truist": {
+  "host": "truist.wd1.myworkdayjobs.com",
+  "site": "Careers"
+ },
+ "umb": {
+  "host": "umb.wd1.myworkdayjobs.com",
+  "note": "Tenant resolved 2026-12-01 by CXS probe during watchlist-completeness audit: site answered live with total=150 postings. Board was previously touched in briefs/hunts with no watchlist coverage.",
+  "site": "UMBExternal"
+ },
+ "unum": {
+  "host": "unum.wd1.myworkdayjobs.com",
+  "site": "External"
+ },
+ "usbank": {
+  "host": "usbank.wd1.myworkdayjobs.com",
+  "site": "US_Bank_Careers"
+ },
+ "utahcounty": {
+  "host": "utahcounty.wd1.myworkdayjobs.com",
+  "site": "Utah_County_Careers"
+ },
+ "westjordan": {
+  "host": "westjordan.wd108.myworkdayjobs.com",
+  "site": "WestJordan"
+ },
+ "wf": {
+  "host": "wf.wd1.myworkdayjobs.com",
+  "site": "WellsFargoJobs"
+ },
+ "wgu": {
+  "host": "wgu.wd5.myworkdayjobs.com",
+  "note": "Pinned Nov 23, 2026 (Lane 3 recovery sweep): site name 'External' confirmed from Nov 10, 2026 WGU filings (e.g. JR-026475 URL /en-US/External/job/...).",
+  "site": "External"
+ }
+}

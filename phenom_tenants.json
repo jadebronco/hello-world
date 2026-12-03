@@ -1,0 +1,40 @@
+{
+ "abskids": {
+  "host": "careers.abskids.com",
+  "id_re": "/job/([A-Za-z0-9-]+)/"
+ },
+ "ajg": {
+  "host": "jobs.ajg.com",
+  "id_re": "/job/([A-Za-z0-9-]+)/"
+ },
+ "commonspirit": {
+  "host": "www.commonspirit.careers",
+  "id_re": "/job/[^/]+/[^/]+/\\d+/(\\d+)/?$",
+  "note": "Audit fix 2026-12-02 (D2): old id_re demanded a quote or '<' after the trailing digits, which never occurs in the bare URL string _phenom_sitemap matches against — 5,884 live job URLs, zero seen keys ever. Live URL shape verified 2026-12-02: /job/<city>/<title-slug>/35300/<jobid> — the pattern captures the final segment."
+ },
+ "fidelity": {
+  "host": "jobs.fidelity.com",
+  "id_re": "/jobs/(\\d+)/",
+  "route": "sitemap",
+  "note": "Audit fix 2026-12-02 (D3): widgets route returns HTTP 403; the sitemap fallback never got the deadline budget the widgets attempt burned (142 total failures). Sitemap verified live 2026-12-02: single urlset, 173 KB, 802 job URLs matching id_re. route=sitemap skips widgets and enrichment."
+ },
+ "humana": {
+  "host": "careers.humana.com",
+  "id_re": "/job/([A-Za-z0-9-]+)/"
+ },
+ "jackhenry": {
+  "host": "careers.jackhenry.com",
+  "id_re": "/job/[^/]+/[^/]+/\\d+/(\\d+)"
+ },
+ "schwab": {
+  "host": "www.schwabjobs.com",
+  "id_re": "/job/[^/]+/[^/]+/33727/(\\d+)",
+  "route": "sitemap",
+  "note": "Audit fix 2026-12-02 (D3): widgets route returns non-JSON after ~68s, so the sitemap fallback never finished inside the fetch deadline (178 consecutive DeadlineTimeouts, zero detections since Nov 30). Sitemap verified live 2026-12-02: single urlset, 161 KB, 270 job URLs matching id_re. route=sitemap skips widgets and enrichment."
+ },
+ "walmart": {
+  "host": "careers.walmart.com",
+  "id_re": "/jobs/(R-[0-9]+)",
+  "note": "Pinned Dec 1, 2026 by Northern Utah census. Phenom tenant; the /widgets refineSearch POST times out through the VM egress (verified repeatedly Dec 1, urllib + requests + fast_detect fetch), so p_phenom falls back to _phenom_sitemap \u2014 verified live Dec 1, 2026: sitemap.xml (2.0 MB) parsed 15,487 job records. NOTE: the DC evergreen template reqs (CP-####-#####, e.g. CP-6090-11023 = Corinne DC #6090 Freight Handler) are NOT in the sitemap \u2014 that surface is registered in browser-sweep-boards.md for the browser lanes."
+ }
+}

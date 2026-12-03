@@ -1,0 +1,22 @@
+{
+ "ford": {
+  "host": "efds.fa.em5.oraclecloud.com",
+  "site": "CX_1"
+ },
+ "macys": {
+  "host": "ebwh.fa.us2.oraclecloud.com",
+  "site": "CX_1001"
+ },
+ "marriott": {
+  "host": "ejwl.fa.us2.oraclecloud.com",
+  "site": "CX"
+ },
+ "oracle": {
+  "host": "eeho.fa.us2.oraclecloud.com",
+  "site": "CX_45001"
+ },
+ "webercounty": {
+  "host": "fa-etrb-saasfaprod1.fa.ocs.oraclecloud.com",
+  "site": "CX_3001"
+ }
+}

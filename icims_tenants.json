@@ -1,0 +1,20 @@
+{
+ "slco": {
+  "host": "careers-slco.icims.com",
+  "name": "Salt Lake County"
+ },
+ "usu": {
+  "host": "careers-usu.icims.com",
+  "name": "Utah State University"
+ },
+ "ccmsi": {
+  "host": "careers-ccmsi.icims.com",
+  "name": "CCMSI",
+  "note": "Tenant registered 2026-12-01 by watchlist-completeness audit: parser-route probe of /sitemap.xml answered 200 with live job URLs (ccmsi 67, netimpact 32) on 2026-12-01."
+ },
+ "netimpact": {
+  "host": "careers-netimpactstrategies.icims.com",
+  "name": "NetImpact Strategies",
+  "note": "Tenant registered 2026-12-01 by watchlist-completeness audit: parser-route probe of /sitemap.xml answered 200 with live job URLs (ccmsi 67, netimpact 32) on 2026-12-01."
+ }
+}
