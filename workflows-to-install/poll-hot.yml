@@ -1,0 +1,52 @@
+name: poll-hot
+
+# Hot-tier co-primary poller (lever M1, built 2026-12-03).
+# Runs poll_offvm.py --hot on GitHub's network so ATS board detection
+# survives a BRAIN VM egress stall. Results commit back to this repo:
+# seen.json (diff state), finds.jsonl (append-only new postings),
+# results/last_run.json (per-run status the VM reads as proof of life).
+on:
+  schedule:
+    # Every 15 minutes at odd minutes (top-of-hour crons get delayed).
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "trigger.txt"
+
+concurrency:
+  group: poller
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install deps
+        run: pip install --quiet requests
+      - name: Poll hot tier
+        run: python3 poll_offvm.py --hot
+      - name: Commit results back
+        run: |
+          git config user.name "brain-poller"
+          git config user.email "brain-poller@users.noreply.github.com"
+          git add seen.json finds.jsonl results/last_run.json \
+                  etag_store.json host_cooldowns.json detect_errors.json \
+                  dropped_boards.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "no changes to commit"
+            exit 0
+          fi
+          git commit -m "poll(hot): $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && break
+            sleep 5
+          done
