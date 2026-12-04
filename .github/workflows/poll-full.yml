@@ -3,8 +3,23 @@ name: poll-full
 # Full-watchlist co-primary poller (lever M1, built 2026-12-03).
 # Same machinery as poll-hot.yml but polls all ~1,226 boards in
 # watchlist.json. Runs every 6 hours: the full list is too heavy for
-# the 15-minute cadence inside GitHub Actions free-tier minutes on a
-# private repo (see README.md — minutes math).
+# the 15-minute cadence inside GitHub Actions free-tier minutes.
+#
+# COMMIT-STEP REPAIR (round-2 refit, 2026-12-03): the original step
+# ended with `git pull --rebase origin main && git push` inside a
+# retry loop whose last command was `sleep`, so a failed push exited
+# 0 and the job showed SUCCESS while nothing ever landed (proven by
+# run 47257731337: poll step 32s, commit step 15s = 3 fast git
+# failures + 2 sleeps, conclusion "success", zero commits). Two
+# defects compounded: (1) actions/checkout leaves a detached HEAD,
+# where `git pull --rebase` refuses to run and bare `git push` has
+# no upstream; (2) the loop swallowed the failure. The step below
+# pushes explicitly with HEAD:master and lets any git failure fail
+# the job loudly. The concurrency group already serializes poller
+# runs, so no rebase is needed; if a human push races a poller push,
+# the push is rejected, the job goes red (visible), and the next
+# cycle retries from a fresh checkout.
+
 on:
   schedule:
     - cron: "23 1,7,13,19 * * *"
@@ -36,13 +51,10 @@ jobs:
           git config user.email "brain-poller@users.noreply.github.com"
           git add seen.json finds.jsonl results/last_run.json \
                   etag_store.json host_cooldowns.json detect_errors.json \
-                  dropped_boards.json 2>/dev/null || true
+                  dropped_boards.json
           if git diff --cached --quiet; then
             echo "no changes to commit"
             exit 0
           fi
           git commit -m "poll(full): $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-          for i in 1 2 3; do
-            git pull --rebase origin main && git push && break
-            sleep 5
-          done
+          git push origin HEAD:master
