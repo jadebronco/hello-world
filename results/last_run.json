@@ -1,0 +1,15 @@
+{
+ "run_at": "2026-12-04T06:06:51.730695+00:00",
+ "mode": "hot",
+ "boards_polled": 138,
+ "errors": 17,
+ "not_modified": 0,
+ "new_finds": 0,
+ "seen_total": 30110,
+ "baseline": true,
+ "error_breakdown": {
+  "HTTP404": 7,
+  "HTTP429": 9,
+  "URLError": 1
+ }
+}
