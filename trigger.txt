@@ -1,1 +1,1 @@
-trigger v2 — round-2 refit end-to-end proof, 2026-12-04T03:13Z
+trigger v3 — 2026-12-04: BRAIN diagnosis probe (does the push trigger fire poll-hot after the corrected workflow install?)
