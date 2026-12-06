@@ -1,11 +1,11 @@
 {
- "run_at": "2026-12-05T23:58:45.801722+00:00",
+ "run_at": "2026-12-06T07:17:16.751193+00:00",
  "mode": "hot",
  "boards_polled": 138,
  "errors": 16,
  "not_modified": 59,
- "new_finds": 0,
- "seen_total": 78979,
+ "new_finds": 271,
+ "seen_total": 79250,
  "baseline": false,
  "error_breakdown": {
   "HTTP429": 9,
