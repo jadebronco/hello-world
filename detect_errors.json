@@ -391,132 +391,132 @@
   "first_failed": "2026-12-04T09:58:00.951500+00:00",
   "last_failed": "2026-12-06T21:24:22.571092+00:00"
  },
- "pg": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 9,
-  "total_failures": 16,
-  "first_failed": "2026-12-05T09:18:48.962454+00:00",
-  "last_failed": "2026-12-06T22:54:31.770538+00:00"
- },
- "draftkings": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 9,
-  "total_failures": 16,
-  "first_failed": "2026-12-05T09:18:48.962454+00:00",
-  "last_failed": "2026-12-06T22:54:31.770538+00:00"
- },
- "r1rcm": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 9,
-  "total_failures": 16,
-  "first_failed": "2026-12-05T09:18:48.962454+00:00",
-  "last_failed": "2026-12-06T22:54:31.770538+00:00"
- },
- "eaglemountaincity": {
-  "ats": "applicantpro",
-  "reason": "HTTP404",
-  "consecutive": 16,
-  "total_failures": 16,
-  "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-06T22:54:31.770538+00:00"
- },
  "jdmachine": {
   "ats": "applicantpro",
   "reason": "HTTP404",
-  "consecutive": 16,
-  "total_failures": 16,
+  "consecutive": 17,
+  "total_failures": 17,
   "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-06T22:54:31.770538+00:00"
- },
- "turncommunityservices": {
-  "ats": "applicantpro",
-  "reason": "HTTP404",
-  "consecutive": 16,
-  "total_failures": 16,
-  "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-06T22:54:31.770538+00:00"
+  "last_failed": "2026-12-07T04:11:03.955413+00:00"
  },
  "gdit": {
   "ats": "workday",
   "reason": "HTTP429",
-  "consecutive": 9,
-  "total_failures": 16,
+  "consecutive": 10,
+  "total_failures": 17,
   "first_failed": "2026-12-05T09:18:48.962454+00:00",
-  "last_failed": "2026-12-06T22:54:31.770538+00:00"
+  "last_failed": "2026-12-07T04:11:03.955413+00:00"
  },
  "pearvc": {
   "ats": "ashby",
   "reason": "HTTP404",
-  "consecutive": 16,
-  "total_failures": 16,
+  "consecutive": 17,
+  "total_failures": 17,
   "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-06T22:54:31.770538+00:00"
+  "last_failed": "2026-12-07T04:11:03.955413+00:00"
  },
- "weberhs": {
+ "eaglemountaincity": {
   "ats": "applicantpro",
   "reason": "HTTP404",
-  "consecutive": 16,
-  "total_failures": 16,
+  "consecutive": 17,
+  "total_failures": 17,
   "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-06T22:54:31.770538+00:00"
+  "last_failed": "2026-12-07T04:11:03.955413+00:00"
  },
- "ccsutah": {
+ "draftkings": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 10,
+  "total_failures": 17,
+  "first_failed": "2026-12-05T09:18:48.962454+00:00",
+  "last_failed": "2026-12-07T04:11:03.955413+00:00"
+ },
+ "turncommunityservices": {
   "ats": "applicantpro",
   "reason": "HTTP404",
-  "consecutive": 16,
-  "total_failures": 16,
+  "consecutive": 17,
+  "total_failures": 17,
   "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-06T22:54:31.770538+00:00"
- },
- "pnc": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 9,
-  "total_failures": 16,
-  "first_failed": "2026-12-05T09:18:48.962454+00:00",
-  "last_failed": "2026-12-06T22:54:31.770538+00:00"
- },
- "wgu": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 9,
-  "total_failures": 9,
-  "first_failed": "2026-12-05T09:18:48.962454+00:00",
-  "last_failed": "2026-12-06T22:54:31.770538+00:00"
- },
- "amlrightsource": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 9,
-  "total_failures": 16,
-  "first_failed": "2026-12-05T09:18:48.962454+00:00",
-  "last_failed": "2026-12-06T22:54:31.770538+00:00"
+  "last_failed": "2026-12-07T04:11:03.955413+00:00"
  },
  "capitalone": {
   "ats": "workday",
   "reason": "HTTP429",
-  "consecutive": 9,
-  "total_failures": 9,
+  "consecutive": 10,
+  "total_failures": 10,
   "first_failed": "2026-12-05T09:18:48.962454+00:00",
-  "last_failed": "2026-12-06T22:54:31.770538+00:00"
+  "last_failed": "2026-12-07T04:11:03.955413+00:00"
  },
  "imh": {
   "ats": "workday",
   "reason": "HTTP429",
-  "consecutive": 7,
-  "total_failures": 7,
+  "consecutive": 8,
+  "total_failures": 8,
   "first_failed": "2026-12-05T21:22:13.779677+00:00",
-  "last_failed": "2026-12-06T22:54:31.770538+00:00"
+  "last_failed": "2026-12-07T04:11:03.955413+00:00"
+ },
+ "r1rcm": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 10,
+  "total_failures": 17,
+  "first_failed": "2026-12-05T09:18:48.962454+00:00",
+  "last_failed": "2026-12-07T04:11:03.955413+00:00"
+ },
+ "ccsutah": {
+  "ats": "applicantpro",
+  "reason": "HTTP404",
+  "consecutive": 17,
+  "total_failures": 17,
+  "first_failed": "2026-12-04T06:06:51.730695+00:00",
+  "last_failed": "2026-12-07T04:11:03.955413+00:00"
  },
  "s-s": {
   "ats": "applicantpro",
   "reason": "HTTP404",
-  "consecutive": 16,
-  "total_failures": 16,
+  "consecutive": 17,
+  "total_failures": 17,
   "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-06T22:54:31.770538+00:00"
+  "last_failed": "2026-12-07T04:11:03.955413+00:00"
+ },
+ "weberhs": {
+  "ats": "applicantpro",
+  "reason": "HTTP404",
+  "consecutive": 17,
+  "total_failures": 17,
+  "first_failed": "2026-12-04T06:06:51.730695+00:00",
+  "last_failed": "2026-12-07T04:11:03.955413+00:00"
+ },
+ "wgu": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 10,
+  "total_failures": 10,
+  "first_failed": "2026-12-05T09:18:48.962454+00:00",
+  "last_failed": "2026-12-07T04:11:03.955413+00:00"
+ },
+ "pg": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 10,
+  "total_failures": 17,
+  "first_failed": "2026-12-05T09:18:48.962454+00:00",
+  "last_failed": "2026-12-07T04:11:03.955413+00:00"
+ },
+ "pnc": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 10,
+  "total_failures": 17,
+  "first_failed": "2026-12-05T09:18:48.962454+00:00",
+  "last_failed": "2026-12-07T04:11:03.955413+00:00"
+ },
+ "amlrightsource": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 10,
+  "total_failures": 17,
+  "first_failed": "2026-12-05T09:18:48.962454+00:00",
+  "last_failed": "2026-12-07T04:11:03.955413+00:00"
  }
 }
