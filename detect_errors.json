@@ -15,22 +15,6 @@
   "first_failed": "2026-12-04T09:58:00.951500+00:00",
   "last_failed": "2026-12-08T03:04:13.998882+00:00"
  },
- "pnc": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 13,
-  "total_failures": 20,
-  "first_failed": "2026-12-05T09:18:48.962454+00:00",
-  "last_failed": "2026-12-08T03:04:13.998882+00:00"
- },
- "pearvc": {
-  "ats": "ashby",
-  "reason": "HTTP404",
-  "consecutive": 20,
-  "total_failures": 20,
-  "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-08T03:04:13.998882+00:00"
- },
  "abnormalsecurity": {
   "ats": "greenhouse",
   "reason": "HTTP404",
@@ -61,14 +45,6 @@
   "consecutive": 8,
   "total_failures": 8,
   "first_failed": "2026-12-04T09:58:00.951500+00:00",
-  "last_failed": "2026-12-08T03:04:13.998882+00:00"
- },
- "amlrightsource": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 13,
-  "total_failures": 20,
-  "first_failed": "2026-12-05T09:18:48.962454+00:00",
   "last_failed": "2026-12-08T03:04:13.998882+00:00"
  },
  "qualcomm": {
@@ -119,14 +95,6 @@
   "first_failed": "2026-12-05T09:18:48.962454+00:00",
   "last_failed": "2026-12-08T03:04:13.998882+00:00"
  },
- "eaglemountaincity": {
-  "ats": "applicantpro",
-  "reason": "HTTP404",
-  "consecutive": 20,
-  "total_failures": 20,
-  "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-08T03:04:13.998882+00:00"
- },
  "truist": {
   "ats": "workday",
   "reason": "HTTP429",
@@ -175,14 +143,6 @@
   "first_failed": "2026-12-04T09:58:00.951500+00:00",
   "last_failed": "2026-12-08T03:04:13.998882+00:00"
  },
- "pg": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 13,
-  "total_failures": 20,
-  "first_failed": "2026-12-05T09:18:48.962454+00:00",
-  "last_failed": "2026-12-08T03:04:13.998882+00:00"
- },
  "pcg": {
   "ats": "workday",
   "reason": "HTTP429",
@@ -199,36 +159,12 @@
   "first_failed": "2026-12-04T09:58:00.951500+00:00",
   "last_failed": "2026-12-08T03:04:13.998882+00:00"
  },
- "s-s": {
-  "ats": "applicantpro",
-  "reason": "HTTP404",
-  "consecutive": 20,
-  "total_failures": 20,
-  "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-08T03:04:13.998882+00:00"
- },
  "landolakes": {
   "ats": "workday",
   "reason": "HTTP429",
   "consecutive": 8,
   "total_failures": 8,
   "first_failed": "2026-12-04T09:58:00.951500+00:00",
-  "last_failed": "2026-12-08T03:04:13.998882+00:00"
- },
- "wgu": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 13,
-  "total_failures": 13,
-  "first_failed": "2026-12-05T09:18:48.962454+00:00",
-  "last_failed": "2026-12-08T03:04:13.998882+00:00"
- },
- "turncommunityservices": {
-  "ats": "applicantpro",
-  "reason": "HTTP404",
-  "consecutive": 20,
-  "total_failures": 20,
-  "first_failed": "2026-12-04T06:06:51.730695+00:00",
   "last_failed": "2026-12-08T03:04:13.998882+00:00"
  },
  "adobe": {
@@ -263,30 +199,6 @@
   "first_failed": "2026-12-04T09:58:00.951500+00:00",
   "last_failed": "2026-12-08T03:04:13.998882+00:00"
  },
- "draftkings": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 13,
-  "total_failures": 20,
-  "first_failed": "2026-12-05T09:18:48.962454+00:00",
-  "last_failed": "2026-12-08T03:04:13.998882+00:00"
- },
- "gdit": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 13,
-  "total_failures": 20,
-  "first_failed": "2026-12-05T09:18:48.962454+00:00",
-  "last_failed": "2026-12-08T03:04:13.998882+00:00"
- },
- "imh": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 11,
-  "total_failures": 11,
-  "first_failed": "2026-12-05T21:22:13.779677+00:00",
-  "last_failed": "2026-12-08T03:04:13.998882+00:00"
- },
  "keybank": {
   "ats": "workday",
   "reason": "HTTP429",
@@ -301,14 +213,6 @@
   "consecutive": 8,
   "total_failures": 8,
   "first_failed": "2026-12-04T09:58:00.951500+00:00",
-  "last_failed": "2026-12-08T03:04:13.998882+00:00"
- },
- "capitalone": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 13,
-  "total_failures": 13,
-  "first_failed": "2026-12-05T09:18:48.962454+00:00",
   "last_failed": "2026-12-08T03:04:13.998882+00:00"
  },
  "travelers": {
@@ -367,14 +271,6 @@
   "first_failed": "2026-12-04T09:58:00.951500+00:00",
   "last_failed": "2026-12-08T03:04:13.998882+00:00"
  },
- "r1rcm": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 13,
-  "total_failures": 20,
-  "first_failed": "2026-12-05T09:18:48.962454+00:00",
-  "last_failed": "2026-12-08T03:04:13.998882+00:00"
- },
  "transamerica": {
   "ats": "workday",
   "reason": "HTTP429",
@@ -397,14 +293,6 @@
   "consecutive": 8,
   "total_failures": 8,
   "first_failed": "2026-12-04T09:58:00.951500+00:00",
-  "last_failed": "2026-12-08T03:04:13.998882+00:00"
- },
- "ccsutah": {
-  "ats": "applicantpro",
-  "reason": "HTTP404",
-  "consecutive": 20,
-  "total_failures": 20,
-  "first_failed": "2026-12-04T06:06:51.730695+00:00",
   "last_failed": "2026-12-08T03:04:13.998882+00:00"
  },
  "theoriamedical": {
@@ -487,14 +375,6 @@
   "first_failed": "2026-12-04T09:58:00.951500+00:00",
   "last_failed": "2026-12-08T03:04:13.998882+00:00"
  },
- "jdmachine": {
-  "ats": "applicantpro",
-  "reason": "HTTP404",
-  "consecutive": 20,
-  "total_failures": 20,
-  "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-08T03:04:13.998882+00:00"
- },
  "fifththird": {
   "ats": "workday",
   "reason": "HTTP429",
@@ -535,12 +415,132 @@
   "first_failed": "2026-12-04T09:58:00.951500+00:00",
   "last_failed": "2026-12-08T03:04:13.998882+00:00"
  },
+ "amlrightsource": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 14,
+  "total_failures": 21,
+  "first_failed": "2026-12-05T09:18:48.962454+00:00",
+  "last_failed": "2026-12-08T04:40:04.790854+00:00"
+ },
+ "capitalone": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 14,
+  "total_failures": 14,
+  "first_failed": "2026-12-05T09:18:48.962454+00:00",
+  "last_failed": "2026-12-08T04:40:04.790854+00:00"
+ },
  "weberhs": {
   "ats": "applicantpro",
   "reason": "HTTP404",
-  "consecutive": 20,
-  "total_failures": 20,
+  "consecutive": 21,
+  "total_failures": 21,
   "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-08T03:04:13.998882+00:00"
+  "last_failed": "2026-12-08T04:40:04.790854+00:00"
+ },
+ "gdit": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 14,
+  "total_failures": 21,
+  "first_failed": "2026-12-05T09:18:48.962454+00:00",
+  "last_failed": "2026-12-08T04:40:04.790854+00:00"
+ },
+ "pnc": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 14,
+  "total_failures": 21,
+  "first_failed": "2026-12-05T09:18:48.962454+00:00",
+  "last_failed": "2026-12-08T04:40:04.790854+00:00"
+ },
+ "eaglemountaincity": {
+  "ats": "applicantpro",
+  "reason": "HTTP404",
+  "consecutive": 21,
+  "total_failures": 21,
+  "first_failed": "2026-12-04T06:06:51.730695+00:00",
+  "last_failed": "2026-12-08T04:40:04.790854+00:00"
+ },
+ "pearvc": {
+  "ats": "ashby",
+  "reason": "HTTP404",
+  "consecutive": 21,
+  "total_failures": 21,
+  "first_failed": "2026-12-04T06:06:51.730695+00:00",
+  "last_failed": "2026-12-08T04:40:04.790854+00:00"
+ },
+ "s-s": {
+  "ats": "applicantpro",
+  "reason": "HTTP404",
+  "consecutive": 21,
+  "total_failures": 21,
+  "first_failed": "2026-12-04T06:06:51.730695+00:00",
+  "last_failed": "2026-12-08T04:40:04.790854+00:00"
+ },
+ "r1rcm": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 14,
+  "total_failures": 21,
+  "first_failed": "2026-12-05T09:18:48.962454+00:00",
+  "last_failed": "2026-12-08T04:40:04.790854+00:00"
+ },
+ "turncommunityservices": {
+  "ats": "applicantpro",
+  "reason": "HTTP404",
+  "consecutive": 21,
+  "total_failures": 21,
+  "first_failed": "2026-12-04T06:06:51.730695+00:00",
+  "last_failed": "2026-12-08T04:40:04.790854+00:00"
+ },
+ "wgu": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 14,
+  "total_failures": 14,
+  "first_failed": "2026-12-05T09:18:48.962454+00:00",
+  "last_failed": "2026-12-08T04:40:04.790854+00:00"
+ },
+ "jdmachine": {
+  "ats": "applicantpro",
+  "reason": "HTTP404",
+  "consecutive": 21,
+  "total_failures": 21,
+  "first_failed": "2026-12-04T06:06:51.730695+00:00",
+  "last_failed": "2026-12-08T04:40:04.790854+00:00"
+ },
+ "draftkings": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 14,
+  "total_failures": 21,
+  "first_failed": "2026-12-05T09:18:48.962454+00:00",
+  "last_failed": "2026-12-08T04:40:04.790854+00:00"
+ },
+ "ccsutah": {
+  "ats": "applicantpro",
+  "reason": "HTTP404",
+  "consecutive": 21,
+  "total_failures": 21,
+  "first_failed": "2026-12-04T06:06:51.730695+00:00",
+  "last_failed": "2026-12-08T04:40:04.790854+00:00"
+ },
+ "pg": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 14,
+  "total_failures": 21,
+  "first_failed": "2026-12-05T09:18:48.962454+00:00",
+  "last_failed": "2026-12-08T04:40:04.790854+00:00"
+ },
+ "imh": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 12,
+  "total_failures": 12,
+  "first_failed": "2026-12-05T21:22:13.779677+00:00",
+  "last_failed": "2026-12-08T04:40:04.790854+00:00"
  }
 }
