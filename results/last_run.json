@@ -1,14 +1,14 @@
 {
- "run_at": "2026-12-10T04:42:34.740921+00:00",
+ "run_at": "2026-12-10T20:21:21.730864+00:00",
  "mode": "hot",
  "boards_polled": 138,
  "errors": 16,
- "not_modified": 83,
- "new_finds": 5,
- "seen_total": 88086,
+ "not_modified": 32,
+ "new_finds": 260,
+ "seen_total": 88346,
  "baseline": false,
  "error_breakdown": {
-  "HTTP404": 7,
-  "HTTP429": 9
+  "HTTP429": 9,
+  "HTTP404": 7
  }
 }
