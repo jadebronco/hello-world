@@ -71,14 +71,6 @@
   "first_failed": "2026-12-19T06:33:28.731385+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
- "huntress": {
-  "ats": "greenhouse",
-  "reason": "HTTP429",
-  "consecutive": 1,
-  "total_failures": 1,
-  "first_failed": "2026-12-19T06:33:28.731385+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
  "openenergytransition": {
   "ats": "greenhouse",
   "reason": "HTTP429",
@@ -183,14 +175,6 @@
   "first_failed": "2026-12-04T09:58:00.951500+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
- "usu": {
-  "ats": "icims",
-  "reason": "HTTP504",
-  "consecutive": 14,
-  "total_failures": 15,
-  "first_failed": "2026-12-17T18:31:58.405505+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
  "mochihealth": {
   "ats": "greenhouse",
   "reason": "HTTP429",
@@ -263,14 +247,6 @@
   "first_failed": "2026-12-19T06:33:28.731385+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
- "slco": {
-  "ats": "icims",
-  "reason": "HTTP504",
-  "consecutive": 14,
-  "total_failures": 15,
-  "first_failed": "2026-12-17T18:31:58.405505+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
  "xphealth": {
   "ats": "greenhouse",
   "reason": "HTTP429",
@@ -293,14 +269,6 @@
   "consecutive": 4,
   "total_failures": 4,
   "first_failed": "2026-12-18T06:50:43.887572+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
- "capitalone": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 59,
-  "total_failures": 59,
-  "first_failed": "2026-12-05T09:18:48.962454+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
  "gocardless": {
@@ -367,14 +335,6 @@
   "first_failed": "2026-12-19T06:33:28.731385+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
- "jdmachine": {
-  "ats": "applicantpro",
-  "reason": "HTTP404",
-  "consecutive": 66,
-  "total_failures": 66,
-  "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
  "ogilvyhealthusa": {
   "ats": "greenhouse",
   "reason": "HTTP429",
@@ -423,14 +383,6 @@
   "first_failed": "2026-12-18T22:55:47.502425+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
- "wgu": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 59,
-  "total_failures": 59,
-  "first_failed": "2026-12-05T09:18:48.962454+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
  "thunes": {
   "ats": "greenhouse",
   "reason": "HTTP429",
@@ -448,14 +400,6 @@
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
  "kindbridgecorporation": {
-  "ats": "greenhouse",
-  "reason": "HTTP429",
-  "consecutive": 1,
-  "total_failures": 1,
-  "first_failed": "2026-12-19T06:33:28.731385+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
- "humaninterest": {
   "ats": "greenhouse",
   "reason": "HTTP429",
   "consecutive": 1,
@@ -527,14 +471,6 @@
   "first_failed": "2026-12-18T22:55:47.502425+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
- "mavenclinic": {
-  "ats": "greenhouse",
-  "reason": "HTTP429",
-  "consecutive": 1,
-  "total_failures": 1,
-  "first_failed": "2026-12-19T06:33:28.731385+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
  "ccmsi": {
   "ats": "icims",
   "reason": "HTTP504",
@@ -591,14 +527,6 @@
   "first_failed": "2026-12-19T06:33:28.731385+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
- "pathward": {
-  "ats": "greenhouse",
-  "reason": "HTTP429",
-  "consecutive": 1,
-  "total_failures": 1,
-  "first_failed": "2026-12-19T06:33:28.731385+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
  "starrez": {
   "ats": "greenhouse",
   "reason": "HTTP429",
@@ -647,22 +575,6 @@
   "first_failed": "2026-12-19T06:33:28.731385+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
- "prolific": {
-  "ats": "greenhouse",
-  "reason": "HTTP429",
-  "consecutive": 1,
-  "total_failures": 1,
-  "first_failed": "2026-12-19T06:33:28.731385+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
- "bamboohr17": {
-  "ats": "greenhouse",
-  "reason": "HTTP429",
-  "consecutive": 1,
-  "total_failures": 1,
-  "first_failed": "2026-12-19T06:33:28.731385+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
  "nationallifeinsurancecompany": {
   "ats": "greenhouse",
   "reason": "HTTP429",
@@ -685,14 +597,6 @@
   "consecutive": 1,
   "total_failures": 1,
   "first_failed": "2026-12-19T06:33:28.731385+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
- "s-s": {
-  "ats": "applicantpro",
-  "reason": "HTTP404",
-  "consecutive": 66,
-  "total_failures": 66,
-  "first_failed": "2026-12-04T06:06:51.730695+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
  "centene": {
@@ -791,14 +695,6 @@
   "first_failed": "2026-12-04T09:58:00.951500+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
- "gitlab": {
-  "ats": "greenhouse",
-  "reason": "HTTP429",
-  "consecutive": 1,
-  "total_failures": 1,
-  "first_failed": "2026-12-19T06:33:28.731385+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
  "westernunion": {
   "ats": "greenhouse",
   "reason": "HTTP429",
@@ -824,14 +720,6 @@
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
  "quanthealth": {
-  "ats": "greenhouse",
-  "reason": "HTTP429",
-  "consecutive": 1,
-  "total_failures": 1,
-  "first_failed": "2026-12-19T06:33:28.731385+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
- "nice": {
   "ats": "greenhouse",
   "reason": "HTTP429",
   "consecutive": 1,
@@ -887,14 +775,6 @@
   "first_failed": "2026-12-18T22:55:47.502425+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
- "weberhs": {
-  "ats": "applicantpro",
-  "reason": "HTTP404",
-  "consecutive": 66,
-  "total_failures": 66,
-  "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
  "godirect": {
   "ats": "workday",
   "reason": "HTTP429",
@@ -904,14 +784,6 @@
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
  "doximity": {
-  "ats": "greenhouse",
-  "reason": "HTTP429",
-  "consecutive": 1,
-  "total_failures": 1,
-  "first_failed": "2026-12-19T06:33:28.731385+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
- "opploans": {
   "ats": "greenhouse",
   "reason": "HTTP429",
   "consecutive": 1,
@@ -1031,14 +903,6 @@
   "first_failed": "2026-12-18T06:50:43.887572+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
- "sofi": {
-  "ats": "greenhouse",
-  "reason": "HTTP429",
-  "consecutive": 1,
-  "total_failures": 1,
-  "first_failed": "2026-12-19T06:33:28.731385+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
  "relaygraduateschoolofeducation": {
   "ats": "greenhouse",
   "reason": "HTTP429",
@@ -1055,28 +919,12 @@
   "first_failed": "2026-12-07T10:00:16.187162+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
- "draftkings": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 59,
-  "total_failures": 66,
-  "first_failed": "2026-12-05T09:18:48.962454+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
  "bmo": {
   "ats": "workday",
   "reason": "HTTP429",
   "consecutive": 27,
   "total_failures": 27,
   "first_failed": "2026-12-04T09:58:00.951500+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
- "ccsutah": {
-  "ats": "applicantpro",
-  "reason": "HTTP404",
-  "consecutive": 66,
-  "total_failures": 66,
-  "first_failed": "2026-12-04T06:06:51.730695+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
  "2u": {
@@ -1157,14 +1005,6 @@
   "consecutive": 27,
   "total_failures": 27,
   "first_failed": "2026-12-04T09:58:00.951500+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
- "recursionpharmaceuticals": {
-  "ats": "greenhouse",
-  "reason": "HTTP429",
-  "consecutive": 1,
-  "total_failures": 1,
-  "first_failed": "2026-12-19T06:33:28.731385+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
  "globalhealthcareexchangeinc": {
@@ -1319,14 +1159,6 @@
   "first_failed": "2026-12-18T22:55:47.502425+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
- "eaglemountaincity": {
-  "ats": "applicantpro",
-  "reason": "HTTP404",
-  "consecutive": 66,
-  "total_failures": 66,
-  "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
  "theocc": {
   "ats": "workday",
   "reason": "HTTP429",
@@ -1375,14 +1207,6 @@
   "first_failed": "2026-12-04T09:58:00.951500+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
- "pearvc": {
-  "ats": "ashby",
-  "reason": "HTTP404",
-  "consecutive": 66,
-  "total_failures": 66,
-  "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
  "arnoldveterinaryhospital": {
   "ats": "greenhouse",
   "reason": "HTTP429",
@@ -1413,14 +1237,6 @@
   "consecutive": 2,
   "total_failures": 2,
   "first_failed": "2026-12-18T22:55:47.502425+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
- "gdit": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 59,
-  "total_failures": 66,
-  "first_failed": "2026-12-05T09:18:48.962454+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
  "convelocareers": {
@@ -1671,22 +1487,6 @@
   "first_failed": "2026-12-19T06:33:28.731385+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
- "r1rcm": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 7,
-  "total_failures": 7,
-  "first_failed": "2026-12-18T14:09:00.682892+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
- "imh": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 57,
-  "total_failures": 57,
-  "first_failed": "2026-12-05T21:22:13.779677+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
  "hanover": {
   "ats": "greenhouse",
   "reason": "HTTP429",
@@ -1703,28 +1503,12 @@
   "first_failed": "2026-12-19T06:33:28.731385+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
- "chime": {
-  "ats": "greenhouse",
-  "reason": "HTTP429",
-  "consecutive": 1,
-  "total_failures": 1,
-  "first_failed": "2026-12-19T06:33:28.731385+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
  "wf": {
   "ats": "workday",
   "reason": "HTTP429",
   "consecutive": 27,
   "total_failures": 27,
   "first_failed": "2026-12-04T09:58:00.951500+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
- "pnc": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 59,
-  "total_failures": 66,
-  "first_failed": "2026-12-05T09:18:48.962454+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
  "wfclainc": {
@@ -1757,14 +1541,6 @@
   "consecutive": 4,
   "total_failures": 4,
   "first_failed": "2026-12-18T06:50:43.887572+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
- "pieinsurance": {
-  "ats": "greenhouse",
-  "reason": "HTTP429",
-  "consecutive": 1,
-  "total_failures": 1,
-  "first_failed": "2026-12-19T06:33:28.731385+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
  "datacamp": {
@@ -1856,22 +1632,6 @@
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
  "trellahealth": {
-  "ats": "greenhouse",
-  "reason": "HTTP429",
-  "consecutive": 1,
-  "total_failures": 1,
-  "first_failed": "2026-12-19T06:33:28.731385+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
- "coinbase": {
-  "ats": "greenhouse",
-  "reason": "HTTP429",
-  "consecutive": 1,
-  "total_failures": 1,
-  "first_failed": "2026-12-19T06:33:28.731385+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
- "generalassembly": {
   "ats": "greenhouse",
   "reason": "HTTP429",
   "consecutive": 1,
@@ -2007,28 +1767,12 @@
   "first_failed": "2026-12-18T22:55:47.502425+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
- "pg": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 59,
-  "total_failures": 66,
-  "first_failed": "2026-12-05T09:18:48.962454+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
  "praxis-health": {
   "ats": "greenhouse",
   "reason": "HTTP429",
   "consecutive": 3,
   "total_failures": 3,
   "first_failed": "2026-12-18T14:09:00.682892+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
- "checkr": {
-  "ats": "greenhouse",
-  "reason": "HTTP429",
-  "consecutive": 1,
-  "total_failures": 1,
-  "first_failed": "2026-12-19T06:33:28.731385+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
  "googlefiber": {
@@ -2053,30 +1797,6 @@
   "consecutive": 27,
   "total_failures": 27,
   "first_failed": "2026-12-04T09:58:00.951500+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
- "amlrightsource": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 59,
-  "total_failures": 66,
-  "first_failed": "2026-12-05T09:18:48.962454+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
- "turncommunityservices": {
-  "ats": "applicantpro",
-  "reason": "HTTP404",
-  "consecutive": 66,
-  "total_failures": 66,
-  "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
- "hometap": {
-  "ats": "greenhouse",
-  "reason": "HTTP429",
-  "consecutive": 1,
-  "total_failures": 1,
-  "first_failed": "2026-12-19T06:33:28.731385+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
  "lhvuk": {
@@ -2199,14 +1919,6 @@
   "first_failed": "2026-12-04T09:58:00.951500+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
  },
- "figure": {
-  "ats": "greenhouse",
-  "reason": "HTTP429",
-  "consecutive": 1,
-  "total_failures": 1,
-  "first_failed": "2026-12-19T06:33:28.731385+00:00",
-  "last_failed": "2026-12-19T06:33:28.731385+00:00"
- },
  "tebra": {
   "ats": "greenhouse",
   "reason": "HTTP429",
@@ -2230,5 +1942,149 @@
   "total_failures": 1,
   "first_failed": "2026-12-19T06:33:28.731385+00:00",
   "last_failed": "2026-12-19T06:33:28.731385+00:00"
+ },
+ "capitalone": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 60,
+  "total_failures": 60,
+  "first_failed": "2026-12-05T09:18:48.962454+00:00",
+  "last_failed": "2026-12-19T10:39:43.015347+00:00"
+ },
+ "ccsutah": {
+  "ats": "applicantpro",
+  "reason": "HTTP404",
+  "consecutive": 67,
+  "total_failures": 67,
+  "first_failed": "2026-12-04T06:06:51.730695+00:00",
+  "last_failed": "2026-12-19T10:39:43.015347+00:00"
+ },
+ "slco": {
+  "ats": "icims",
+  "reason": "HTTP504",
+  "consecutive": 15,
+  "total_failures": 16,
+  "first_failed": "2026-12-17T18:31:58.405505+00:00",
+  "last_failed": "2026-12-19T10:39:43.015347+00:00"
+ },
+ "amlrightsource": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 60,
+  "total_failures": 67,
+  "first_failed": "2026-12-05T09:18:48.962454+00:00",
+  "last_failed": "2026-12-19T10:39:43.015347+00:00"
+ },
+ "wgu": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 60,
+  "total_failures": 60,
+  "first_failed": "2026-12-05T09:18:48.962454+00:00",
+  "last_failed": "2026-12-19T10:39:43.015347+00:00"
+ },
+ "pg": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 60,
+  "total_failures": 67,
+  "first_failed": "2026-12-05T09:18:48.962454+00:00",
+  "last_failed": "2026-12-19T10:39:43.015347+00:00"
+ },
+ "imh": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 58,
+  "total_failures": 58,
+  "first_failed": "2026-12-05T21:22:13.779677+00:00",
+  "last_failed": "2026-12-19T10:39:43.015347+00:00"
+ },
+ "eaglemountaincity": {
+  "ats": "applicantpro",
+  "reason": "HTTP404",
+  "consecutive": 67,
+  "total_failures": 67,
+  "first_failed": "2026-12-04T06:06:51.730695+00:00",
+  "last_failed": "2026-12-19T10:39:43.015347+00:00"
+ },
+ "draftkings": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 60,
+  "total_failures": 67,
+  "first_failed": "2026-12-05T09:18:48.962454+00:00",
+  "last_failed": "2026-12-19T10:39:43.015347+00:00"
+ },
+ "usu": {
+  "ats": "icims",
+  "reason": "HTTP504",
+  "consecutive": 15,
+  "total_failures": 16,
+  "first_failed": "2026-12-17T18:31:58.405505+00:00",
+  "last_failed": "2026-12-19T10:39:43.015347+00:00"
+ },
+ "jdmachine": {
+  "ats": "applicantpro",
+  "reason": "HTTP404",
+  "consecutive": 67,
+  "total_failures": 67,
+  "first_failed": "2026-12-04T06:06:51.730695+00:00",
+  "last_failed": "2026-12-19T10:39:43.015347+00:00"
+ },
+ "weberhs": {
+  "ats": "applicantpro",
+  "reason": "HTTP404",
+  "consecutive": 67,
+  "total_failures": 67,
+  "first_failed": "2026-12-04T06:06:51.730695+00:00",
+  "last_failed": "2026-12-19T10:39:43.015347+00:00"
+ },
+ "pnc": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 60,
+  "total_failures": 67,
+  "first_failed": "2026-12-05T09:18:48.962454+00:00",
+  "last_failed": "2026-12-19T10:39:43.015347+00:00"
+ },
+ "pearvc": {
+  "ats": "ashby",
+  "reason": "HTTP404",
+  "consecutive": 67,
+  "total_failures": 67,
+  "first_failed": "2026-12-04T06:06:51.730695+00:00",
+  "last_failed": "2026-12-19T10:39:43.015347+00:00"
+ },
+ "turncommunityservices": {
+  "ats": "applicantpro",
+  "reason": "HTTP404",
+  "consecutive": 67,
+  "total_failures": 67,
+  "first_failed": "2026-12-04T06:06:51.730695+00:00",
+  "last_failed": "2026-12-19T10:39:43.015347+00:00"
+ },
+ "s-s": {
+  "ats": "applicantpro",
+  "reason": "HTTP404",
+  "consecutive": 67,
+  "total_failures": 67,
+  "first_failed": "2026-12-04T06:06:51.730695+00:00",
+  "last_failed": "2026-12-19T10:39:43.015347+00:00"
+ },
+ "gdit": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 60,
+  "total_failures": 67,
+  "first_failed": "2026-12-05T09:18:48.962454+00:00",
+  "last_failed": "2026-12-19T10:39:43.015347+00:00"
+ },
+ "r1rcm": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 8,
+  "total_failures": 8,
+  "first_failed": "2026-12-18T14:09:00.682892+00:00",
+  "last_failed": "2026-12-19T10:39:43.015347+00:00"
  }
 }
