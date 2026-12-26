@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-26T18:57:08.595911+00:00",
+ "run_at": "2026-12-26T22:43:57.951449+00:00",
  "mode": "hot",
  "boards_polled": 138,
  "errors": 19,
@@ -8,8 +8,8 @@
  "seen_total": 117478,
  "baseline": false,
  "error_breakdown": {
+  "HTTP429": 9,
   "HTTP404": 8,
-  "URLError": 2,
-  "HTTP429": 9
+  "URLError": 2
  }
 }
