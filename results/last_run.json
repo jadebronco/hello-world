@@ -1,16 +1,16 @@
 {
- "run_at": "2026-12-27T08:41:13.239418+00:00",
+ "run_at": "2026-12-27T15:44:08.259537+00:00",
  "mode": "hot",
  "boards_polled": 138,
  "errors": 36,
  "not_modified": 82,
- "new_finds": 0,
- "seen_total": 117556,
+ "new_finds": 20,
+ "seen_total": 117576,
  "baseline": false,
  "error_breakdown": {
-  "HTTP503": 17,
+  "HTTP404": 8,
   "HTTP429": 9,
-  "URLError": 2,
-  "HTTP404": 8
+  "HTTP503": 17,
+  "URLError": 2
  }
 }
