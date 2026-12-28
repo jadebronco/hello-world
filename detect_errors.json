@@ -2007,148 +2007,292 @@
   "first_failed": "2026-12-27T23:01:30.901382+00:00",
   "last_failed": "2026-12-27T23:01:30.901382+00:00"
  },
- "s-s": {
-  "ats": "applicantpro",
-  "reason": "HTTP404",
-  "consecutive": 124,
-  "total_failures": 124,
-  "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-28T00:01:47.258910+00:00"
- },
- "r1rcm": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 14,
-  "total_failures": 65,
-  "first_failed": "2026-12-26T07:27:40.670938+00:00",
-  "last_failed": "2026-12-28T00:01:47.258910+00:00"
- },
- "jdmachine": {
-  "ats": "applicantpro",
-  "reason": "HTTP404",
-  "consecutive": 124,
-  "total_failures": 124,
-  "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-28T00:01:47.258910+00:00"
- },
- "gdit": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 14,
-  "total_failures": 124,
-  "first_failed": "2026-12-26T07:27:40.670938+00:00",
-  "last_failed": "2026-12-28T00:01:47.258910+00:00"
- },
- "usu": {
-  "ats": "icims",
-  "reason": "URLError:<urlopen error [Errno -2] Name or service not known>",
-  "consecutive": 47,
-  "total_failures": 73,
-  "first_failed": "2026-12-20T20:49:16.337550+00:00",
-  "last_failed": "2026-12-28T00:01:47.258910+00:00"
- },
- "pnc": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 14,
-  "total_failures": 124,
-  "first_failed": "2026-12-26T07:27:40.670938+00:00",
-  "last_failed": "2026-12-28T00:01:47.258910+00:00"
- },
- "ccsutah": {
-  "ats": "applicantpro",
-  "reason": "HTTP404",
-  "consecutive": 124,
-  "total_failures": 124,
-  "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-28T00:01:47.258910+00:00"
- },
- "slco": {
-  "ats": "icims",
-  "reason": "URLError:<urlopen error [Errno -2] Name or service not known>",
-  "consecutive": 47,
-  "total_failures": 73,
-  "first_failed": "2026-12-20T20:49:16.337550+00:00",
-  "last_failed": "2026-12-28T00:01:47.258910+00:00"
- },
- "pearvc": {
-  "ats": "ashby",
-  "reason": "HTTP404",
-  "consecutive": 124,
-  "total_failures": 124,
-  "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-28T00:01:47.258910+00:00"
- },
- "pg": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 14,
-  "total_failures": 124,
-  "first_failed": "2026-12-26T07:27:40.670938+00:00",
-  "last_failed": "2026-12-28T00:01:47.258910+00:00"
- },
- "coursera": {
-  "ats": "greenhouse",
-  "reason": "HTTP404",
-  "consecutive": 1,
-  "total_failures": 30,
-  "first_failed": "2026-12-28T00:01:47.258910+00:00",
-  "last_failed": "2026-12-28T00:01:47.258910+00:00"
- },
- "turncommunityservices": {
-  "ats": "applicantpro",
-  "reason": "HTTP404",
-  "consecutive": 124,
-  "total_failures": 124,
-  "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-28T00:01:47.258910+00:00"
- },
- "amlrightsource": {
-  "ats": "workday",
-  "reason": "HTTP429",
-  "consecutive": 14,
-  "total_failures": 124,
-  "first_failed": "2026-12-26T07:27:40.670938+00:00",
-  "last_failed": "2026-12-28T00:01:47.258910+00:00"
- },
  "capitalone": {
   "ats": "workday",
   "reason": "HTTP429",
-  "consecutive": 13,
-  "total_failures": 13,
+  "consecutive": 14,
+  "total_failures": 14,
   "first_failed": "2026-12-26T14:17:25.100603+00:00",
-  "last_failed": "2026-12-28T00:01:47.258910+00:00"
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
  },
  "draftkings": {
   "ats": "workday",
   "reason": "HTTP429",
-  "consecutive": 14,
-  "total_failures": 124,
+  "consecutive": 15,
+  "total_failures": 125,
   "first_failed": "2026-12-26T07:27:40.670938+00:00",
-  "last_failed": "2026-12-28T00:01:47.258910+00:00"
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
  },
- "weberhs": {
+ "ccsutah": {
   "ats": "applicantpro",
   "reason": "HTTP404",
-  "consecutive": 124,
-  "total_failures": 124,
+  "consecutive": 125,
+  "total_failures": 125,
   "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-28T00:01:47.258910+00:00"
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "bcutah": {
+  "ats": "applicantpro",
+  "reason": "HTTP503",
+  "consecutive": 1,
+  "total_failures": 1,
+  "first_failed": "2026-12-28T06:01:38.236656+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "dbhutah": {
+  "ats": "applicantpro",
+  "reason": "HTTP503",
+  "consecutive": 1,
+  "total_failures": 1,
+  "first_failed": "2026-12-28T06:01:38.236656+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "imh": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 1,
+  "total_failures": 1,
+  "first_failed": "2026-12-28T06:01:38.236656+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "pg": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 15,
+  "total_failures": 125,
+  "first_failed": "2026-12-26T07:27:40.670938+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "amlrightsource": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 15,
+  "total_failures": 125,
+  "first_failed": "2026-12-26T07:27:40.670938+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "cachecounty": {
+  "ats": "applicantpro",
+  "reason": "HTTP503",
+  "consecutive": 1,
+  "total_failures": 1,
+  "first_failed": "2026-12-28T06:01:38.236656+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "usu": {
+  "ats": "icims",
+  "reason": "URLError:<urlopen error [Errno -2] Name or service not known>",
+  "consecutive": 48,
+  "total_failures": 74,
+  "first_failed": "2026-12-20T20:49:16.337550+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "elevatecu": {
+  "ats": "applicantpro",
+  "reason": "HTTP503",
+  "consecutive": 1,
+  "total_failures": 1,
+  "first_failed": "2026-12-28T06:01:38.236656+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "ogdencity": {
+  "ats": "applicantpro",
+  "reason": "HTTP503",
+  "consecutive": 1,
+  "total_failures": 1,
+  "first_failed": "2026-12-28T06:01:38.236656+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "slco": {
+  "ats": "icims",
+  "reason": "URLError:<urlopen error [Errno -2] Name or service not known>",
+  "consecutive": 48,
+  "total_failures": 74,
+  "first_failed": "2026-12-20T20:49:16.337550+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "pnc": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 15,
+  "total_failures": 125,
+  "first_failed": "2026-12-26T07:27:40.670938+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "laytoncity": {
+  "ats": "applicantpro",
+  "reason": "HTTP503",
+  "consecutive": 1,
+  "total_failures": 1,
+  "first_failed": "2026-12-28T06:01:38.236656+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "pearvc": {
+  "ats": "ashby",
+  "reason": "HTTP404",
+  "consecutive": 125,
+  "total_failures": 125,
+  "first_failed": "2026-12-04T06:06:51.730695+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "coursera": {
+  "ats": "greenhouse",
+  "reason": "HTTP404",
+  "consecutive": 2,
+  "total_failures": 31,
+  "first_failed": "2026-12-28T00:01:47.258910+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
  },
  "eaglemountaincity": {
   "ats": "applicantpro",
   "reason": "HTTP404",
-  "consecutive": 124,
-  "total_failures": 124,
+  "consecutive": 125,
+  "total_failures": 125,
   "first_failed": "2026-12-04T06:06:51.730695+00:00",
-  "last_failed": "2026-12-28T00:01:47.258910+00:00"
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "gossner": {
+  "ats": "applicantpro",
+  "reason": "HTTP503",
+  "consecutive": 1,
+  "total_failures": 1,
+  "first_failed": "2026-12-28T06:01:38.236656+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "daviscountyutah": {
+  "ats": "applicantpro",
+  "reason": "HTTP503",
+  "consecutive": 1,
+  "total_failures": 1,
+  "first_failed": "2026-12-28T06:01:38.236656+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "utcourts": {
+  "ats": "applicantpro",
+  "reason": "HTTP503",
+  "consecutive": 1,
+  "total_failures": 1,
+  "first_failed": "2026-12-28T06:01:38.236656+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "s-s": {
+  "ats": "applicantpro",
+  "reason": "HTTP404",
+  "consecutive": 125,
+  "total_failures": 125,
+  "first_failed": "2026-12-04T06:06:51.730695+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "turncommunityservices": {
+  "ats": "applicantpro",
+  "reason": "HTTP404",
+  "consecutive": 125,
+  "total_failures": 125,
+  "first_failed": "2026-12-04T06:06:51.730695+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "wasatch": {
+  "ats": "applicantpro",
+  "reason": "HTTP503",
+  "consecutive": 1,
+  "total_failures": 1,
+  "first_failed": "2026-12-28T06:01:38.236656+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "r1rcm": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 15,
+  "total_failures": 66,
+  "first_failed": "2026-12-26T07:27:40.670938+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "hyrumcity": {
+  "ats": "applicantpro",
+  "reason": "HTTP503",
+  "consecutive": 1,
+  "total_failures": 1,
+  "first_failed": "2026-12-28T06:01:38.236656+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "loganutah": {
+  "ats": "applicantpro",
+  "reason": "HTTP503",
+  "consecutive": 1,
+  "total_failures": 1,
+  "first_failed": "2026-12-28T06:01:38.236656+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "firststephouse": {
+  "ats": "applicantpro",
+  "reason": "HTTP503",
+  "consecutive": 1,
+  "total_failures": 1,
+  "first_failed": "2026-12-28T06:01:38.236656+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "granite": {
+  "ats": "applicantpro",
+  "reason": "HTTP503",
+  "consecutive": 1,
+  "total_failures": 1,
+  "first_failed": "2026-12-28T06:01:38.236656+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "northlogancity": {
+  "ats": "applicantpro",
+  "reason": "HTTP503",
+  "consecutive": 1,
+  "total_failures": 1,
+  "first_failed": "2026-12-28T06:01:38.236656+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
  },
  "wgu": {
   "ats": "workday",
   "reason": "HTTP429",
-  "consecutive": 14,
-  "total_failures": 117,
+  "consecutive": 15,
+  "total_failures": 118,
   "first_failed": "2026-12-26T07:27:40.670938+00:00",
-  "last_failed": "2026-12-28T00:01:47.258910+00:00"
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "weberhs": {
+  "ats": "applicantpro",
+  "reason": "HTTP404",
+  "consecutive": 125,
+  "total_failures": 125,
+  "first_failed": "2026-12-04T06:06:51.730695+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "gdit": {
+  "ats": "workday",
+  "reason": "HTTP429",
+  "consecutive": 15,
+  "total_failures": 125,
+  "first_failed": "2026-12-26T07:27:40.670938+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "wasatchcounty": {
+  "ats": "applicantpro",
+  "reason": "HTTP503",
+  "consecutive": 1,
+  "total_failures": 1,
+  "first_failed": "2026-12-28T06:01:38.236656+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "jdmachine": {
+  "ats": "applicantpro",
+  "reason": "HTTP404",
+  "consecutive": 125,
+  "total_failures": 125,
+  "first_failed": "2026-12-04T06:06:51.730695+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
+ },
+ "utahfirst": {
+  "ats": "applicantpro",
+  "reason": "HTTP503",
+  "consecutive": 1,
+  "total_failures": 1,
+  "first_failed": "2026-12-28T06:01:38.236656+00:00",
+  "last_failed": "2026-12-28T06:01:38.236656+00:00"
  }
 }
