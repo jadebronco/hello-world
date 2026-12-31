@@ -1,17 +1,15 @@
 {
- "run_at": "2026-12-31T08:06:31.908007+00:00",
- "mode": "full",
- "boards_polled": 1144,
- "errors": 323,
- "not_modified": 595,
- "new_finds": 425,
- "seen_total": 123102,
+ "run_at": "2026-12-31T11:40:27.380756+00:00",
+ "mode": "hot",
+ "boards_polled": 138,
+ "errors": 19,
+ "not_modified": 79,
+ "new_finds": 14,
+ "seen_total": 123116,
  "baseline": false,
  "error_breakdown": {
-  "HTTP429": 259,
-  "HTTP503": 44,
-  "HTTP404": 15,
-  "URLError": 4,
-  "JSONDecodeError": 1
+  "HTTP429": 9,
+  "URLError": 2,
+  "HTTP404": 8
  }
 }
